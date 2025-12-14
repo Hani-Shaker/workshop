@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>صفحة الأدمن - ورشة المعلم </title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="text-center">صفحة الأدمن</h1>
+    <div class="admin-controls">
+      <input id="searchInput" placeholder="ابحث بالاسم أو الجوال أو ID" />
+      <button id="reloadBtn" class="btn">تحديث</button>
+      <button id="exportBtn" class="btn secondary">تصدير JSON</button>
+      <div id="receiveStatusBox">
+        <label for="receiveStatus">حالة التسليم</label>
+        <select id="receiveStatus" name="receiveStatus">
+          <option value="all" selected>كل الحالات</option>
+          <option value="done">تم التسليم</option>
+          <option value="pending">لم يتم التسليم</option>
+        </select>
+      </div>
+      <a href="index.html" class="btn">رجوع</a>
+   
+    </div>
+      <p id="backupMsg1"></p>   
+      <p id="backupMsg"></p>   
+    <div id="list" class="list"></div>
+  </div>
+  <!-- Edit Modal -->
+<div id="editModal" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%);
+    background:white; padding:20px; border:1px solid #ccc; border-radius:10px; z-index:1000; max-width:400px; overflow:auto; max-height:90%;">
+    <h3>تعديل السجل</h3>
+
+    <label>اسم العميل:</label>
+    <input id="editClientName" type="text"><br><br>
+
+    <label>مهنة العميل:</label>
+    <input id="editJob" type="text"><br><br>
+
+    <label>رقم الجوال:</label>
+    <input id="editMobile" type="text"><br><br>
+
+    <label>نوع الجهاز:</label>
+    <input id="editDeviceType" type="text"><br><br>
+
+    <label>الماركة:</label>
+    <input id="editBrand" type="text"><br><br>
+
+    <label>الوصف:</label>
+    <input id="editDescription" type="text"><br><br>
+
+    <label>العطل:</label>
+    <input id="editProblem" type="text"><br><br>
+
+    <label>العربون:</label>
+    <input id="editDeposit" type="number"><br><br>
+
+    <label>السعر:</label>
+    <input id="editPrice" type="number"><br><br>
+
+    <label>الباقي:</label>
+    <input id="editRemaining" type="number"><br><br>
+
+    <label>تاريخ الاستلام:</label>
+    <input id="editReceiveDate" type="date"><br><br>
+
+    <label>تاريخ التسليم:</label>
+    <input id="editDeliveryDate" type="date"><br><br>
+
+    <label>قطع الغيار:</label>
+    <input id="editParts" type="text"><br><br>
+    
+    <!-- <label>حالة التسليم:</label>
+    <input id="editReceiveStatus" type="text"><br><br> -->
+
+    <label>حالة التسليم</label>
+    <select id="editReceiveStatus">
+      <option value="pending" selected>لم يتم التسليم</option>
+      <option value="done">تم التسليم</option>
+    </select>
+
+    <label>الملاحظات:</label>
+    <input id="editNotes" type="text"><br><br>
+
+    <button id="saveEditBtn">حفظ</button>
+    <button id="cancelEditBtn">إلغاء</button>
+</div>
+
+
+  <script src="renderer.js"></script>
+</body>
+</html>

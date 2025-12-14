@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تسجيل جديد - ورشة المعلم </title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .form div {
+      margin-bottom: 15px;
+      width: 100%;
+    }
+    .form input, .form select, .form textarea {
+      width: 100%;
+      padding: 8px 10px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    .btn {
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .none{
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+      <a href="index.html" class="btn">رجوع</a>
+    <h1 class="text-center">تسجيل جديد</h1>
+
+    <form id="formRegistration" class="form">
+      
+      <div>
+        <label for="id">رقم المعدة (ID)</label>
+        <input id="id" name="id" type="text" value="" readonly>
+      </div>
+
+      <div>
+        <label for="clientName">اسم العميل</label>
+        <input id="clientName" name="clientName" type="text" placeholder="اسم العميل" required>
+      </div>
+
+      <div>
+        <label for="mobile">رقم العميل</label>
+        <input id="mobile" name="mobile" type="text" placeholder="010..." required>
+      </div>
+
+      <div>
+        <label for="job">مهنة العميل</label>
+        <select id="job" name="job">
+          <option>عامل</option>
+          <option>نجار</option>
+          <option>سباك</option>
+          <option>كهربائي</option>
+          <option>حداد</option>
+          <option>نحات</option>
+          <option>مقاول</option>
+          <option>جبس</option>
+          <option>اخرى ...</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="deviceType">نوع المعدة</label>
+        <input id="deviceType" name="deviceType" type="text" placeholder="مثال: مكنة، خلاط...">
+      </div>
+
+      <div>
+        <label for="description">الوصف</label>
+        <input id="description" name="description" type="text" placeholder="مثال: 800 وات">
+      </div>
+
+      <div>
+        <label for="brand">الماركة</label>
+        <select id="brand" name="brand">
+          <option>Makita</option>
+          <option>DeWalt</option>
+          <option>APT</option>
+          <option>FiT</option>
+          <option>stanley</option>
+          <option>CROwn</option>
+          <option>Power</option>
+          <option>TOTAL</option>
+          <option>Bosch</option>
+          <option>Max</option>
+          <option>inco</option>
+          <option>اخرى ...</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="problem">الاعطال</label>
+        <input id="problem" name="problem" type="text" placeholder="مثال: فاصل">
+      </div>
+
+      <div class="none">
+        <label for="price">السعر</label>
+        <input id="price" name="price" type="number" placeholder="0">
+      </div>
+      <div>
+        <label for="deposit">العربون</label>
+        <input id="deposit" name="deposit" type="number" placeholder="0">
+      </div>
+
+      <div class="none">
+        <label for="remaining">الباقي</label>
+        <input id="remaining" name="remaining" type="number" placeholder="قد يترك حاليا">
+      </div>
+
+      <div>
+        <label for="receiveDate">تاريخ الاستلام</label>
+        <input id="receiveDate" name="receiveDate" type="date">
+      </div>
+
+      <div class="none">
+        <label for="deliveryDate">تاريخ التسليم</label>
+        <input id="deliveryDate" name="deliveryDate" type="date">
+      </div>
+
+      <div class="none">
+        <label for="parts">قطع الغيار</label>
+        <input id="parts" name="parts" type="text" placeholder="قد يترك حاليا">
+      </div>
+
+      <div class="none">
+      <label for="receiveStatus">حالة التسليم</label>
+      <select id="receiveStatus" name="receiveStatus">
+        <option value="pending" selected>لم يتم التسليم</option>        
+        <option value="done">تم التسليم</option>
+      </select>
+      </div>
+
+      <div>
+        <label for="notes">ملاحظات</label>
+        <textarea id="notes" name="notes" placeholder="ملاحظات"></textarea>
+      </div>
+
+      <div class="buttons">
+        <button id="addBtn" class="btn">حفظ وتسجيل</button>
+      </div>
+
+      <div id="msg" class="msg"></div>
+    </form>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
